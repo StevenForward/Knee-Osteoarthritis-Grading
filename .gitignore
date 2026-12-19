@@ -1,0 +1,12 @@
+# Trained weights (about 45 MB): regenerate by running the notebook
+*.pt
+*.pth
+# Kaggle / local run outputs and data
+outputs/
+data/
+kneeKL224/
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store

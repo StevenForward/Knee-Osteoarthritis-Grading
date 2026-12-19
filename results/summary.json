@@ -1,0 +1,27 @@
+{
+  "chosen_C": 0.01,
+  "network_run": "ResNet-18 (run B)",
+  "test": {
+    "Logistic regression (64x64, C=0.01)": {
+      "accuracy": 0.41243961352657005,
+      "balanced_accuracy": 0.4505459147328118,
+      "macro_F1": 0.4035888000108174,
+      "weighted_F1": 0.4159905504317862,
+      "quadratic_kappa": 0.48545630890361635,
+      "within_one_grade": 0.7916666666666666,
+      "train_time_s": 106.94865465164185,
+      "parameters": 20485.0
+    },
+    "ResNet-18 (run B) (128x128)": {
+      "accuracy": 0.6539855072463768,
+      "balanced_accuracy": 0.657440162505354,
+      "macro_F1": 0.6623288922934076,
+      "weighted_F1": 0.6398942933654039,
+      "quadratic_kappa": 0.7955030853521095,
+      "within_one_grade": 0.9148550724637681,
+      "train_time_s": 97.46066284179688,
+      "parameters": 11179077.0
+    }
+  },
+  "duplicate_groups_across_splits": 0
+}
