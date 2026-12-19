@@ -1,0 +1,9 @@
+# Preinstalled on Kaggle Notebooks; needed only to run elsewhere.
+torch>=2.0
+torchvision>=0.15
+scikit-learn>=1.2
+numpy
+pandas
+matplotlib
+pillow
+kagglehub   # only used off Kaggle, to download the dataset
