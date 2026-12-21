@@ -7,7 +7,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-baseline-F7931E?logo=scikitlearn&logoColor=white)
 ![Kaggle](https://img.shields.io/badge/Runs%20on-Kaggle%20GPU-20BEFF?logo=kaggle&logoColor=white)
 
-Steven Sanchez-Deleg · CSCI 357 final project (Images track), December 2026 · 🎥 **[Video walkthrough](https://drive.google.com/file/d/1HIY5M4CipnfP-JdoGJgS20zFlqCdEnvt/view?usp=sharing)** · 📄 **[Full report (PDF)](REPORT.pdf)**
+Steven Sanchez-Deleg · CSCI 357 final project (Images track), December 2026 · 🎥 **[Video walkthrough](https://drive.google.com/file/d/1HIY5M4CipnfP-JdoGJgS20zFlqCdEnvt/view?usp=sharing)** · 📄 **[Full report (PDF)](REPORT.pdf)** · 📓 **[Live notebook on Kaggle](https://www.kaggle.com/code/stevensanchezdeleg/knee-osteoarthritis-discoveries)**
 
 > **Result:** An ImageNet-pretrained ResNet-18, fine-tuned on 5,778 knee X-rays, grades osteoarthritis severity (Kellgren-Lawrence 0-4) with **65.4% test accuracy and 0.80 quadratic weighted kappa**, versus **41.2% and 0.49** for logistic regression on raw pixels. 91.5% of its predictions are within one grade of the expert label.
 
@@ -71,7 +71,9 @@ For a quick smoke test first, add `import os; os.environ["QUICK"] = "1"` as the 
 
 ## Repository layout
 ```
-knee_oa_kl_grading.ipynb   end-to-end notebook: data, EDA, both models, evaluation, demo
+knee_oa_kl_grading.ipynb   end-to-end notebook: data prep, EDA, baseline + network
+                           training, evaluation, every figure and table, live demo
+REPORT.pdf                 the written report
 figures/                   every figure in this README and the report (produced by the notebook)
 results/                   test metrics, training histories, C search, error profile (CSV/JSON)
 requirements.txt
