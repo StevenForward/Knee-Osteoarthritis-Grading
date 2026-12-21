@@ -7,7 +7,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-baseline-F7931E?logo=scikitlearn&logoColor=white)
 ![Kaggle](https://img.shields.io/badge/Runs%20on-Kaggle%20GPU-20BEFF?logo=kaggle&logoColor=white)
 
-Steven Sanchez-Deleg · CSCI 357 final project (Images track), December 2026 · 🎥 **[Video walkthrough](TODO-add-video-link)**
+Steven Sanchez-Deleg · CSCI 357 final project (Images track), December 2026 · 🎥 **[Video walkthrough](https://drive.google.com/file/d/1HIY5M4CipnfP-JdoGJgS20zFlqCdEnvt/view?usp=sharing)** · 📄 **[Full report (PDF)](REPORT.pdf)**
 
 > **Result:** An ImageNet-pretrained ResNet-18, fine-tuned on 5,778 knee X-rays, grades osteoarthritis severity (Kellgren-Lawrence 0-4) with **65.4% test accuracy and 0.80 quadratic weighted kappa**, versus **41.2% and 0.49** for logistic regression on raw pixels. 91.5% of its predictions are within one grade of the expert label.
 
